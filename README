@@ -1,0 +1,27 @@
+BASHBOOK
+-----------------------------------------------------------------------------
+A simple program similar to Facebook, allowing users to add friends and chat. 
+-----------------------------------------------------------------------------
+
+Instructions: 
+
+Step 1: Running the Server
+	- Once your terminal is open, navigate using 'cd' to your Bashbook directory
+	- Run the server script
+		--> ./server.sh
+		- The server will begin listening for requests from the client
+
+Step 2: Running the Client
+	- Once the server is listening, open a new window in your terminal
+	- The new window will automatically open in your Bashbook directory
+	- Run the client script and enter the desired userId after
+		--> ./client.sh userID
+		- You are now logged on
+		- If the userID does not exist, it will be created
+	- Enter a request: create, add, post, display
+	- Enter other arguments as needed
+	- Type 'help' to see how which arguments are required
+	- To leave, either use control+c, or type 'quit', 'end', or 'leave'
+	
+Step 3: 
+	
